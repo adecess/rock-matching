@@ -28,8 +28,6 @@ cargo run
 
 The deployed frontend origin must be supplied.
 
-⚠️ The backend's WSS URL is not an origin value ⚠️
-
 # Websocket
 
 `/ws` is a read-only websocket that returns the latest order book snapshot when connected and streams updates. It
